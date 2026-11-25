@@ -9,7 +9,7 @@
 - 개인용 `sunwoo162/chwippo` 및 운영 데이터는 이전하거나 변경하지 않는다.
 
 ## 기준 문서
-- v3.1 원본: `design/v3.1/` (원본 등록은 별도 검증 후 완료 표기).
+- v3.1 원본: [design/v3.1/00_README.md](design/v3.1/00_README.md) — 원본 30개 Git blob 해시 대조 완료.
 - 제품: [guinyoon/career-on](https://github.com/guinyoon/career-on).
 
 ## 관리 원칙
